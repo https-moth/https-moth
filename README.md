@@ -1,9 +1,9 @@
 <h1 align="center">🌸 Olá, eu sou a Isadora 🌸</h1>
 
 <p align="center">
-  💻 Desenvolvedora em formação <br>
+  💻 Suporte e Manutenção em Informática <br>
   ✨ Estudante de Engenharia Eletrônica<br>
-  🩷 Apaixonada por tecnologia, programação e desenvolvimento web
+  🩷 Apaixonada por tecnologia e Design
 </p>
 
 <div align="center">
@@ -49,7 +49,6 @@
 -  Estudante de Engenharia Eletrônica
 -  Focada em desenvolvimento web
 -  Aprendendo JavaScript, PHP, Python e Banco de Dados
--  Em busca de novos desafios e oportunidades para crescer na área de tecnologia
 
 ---
 
